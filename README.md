@@ -1,0 +1,1 @@
+A GPU based implementation for representing protein shapes as 3D Zernike Descriptors
